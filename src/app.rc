@@ -1,0 +1,25 @@
+101 ICON "src/app.ico"
+1 24 "src/app.manifest"
+1 VERSIONINFO
+FILEVERSION 2,0,0,0
+PRODUCTVERSION 2,0,0,0
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "FileDescription", "DualScreenAlerts"
+      VALUE "FileVersion", "2.0.0"
+      VALUE "ProductName", "DualScreenAlerts"
+      VALUE "ProductVersion", "2.0.0"
+      VALUE "OriginalFilename", "DualScreenAlerts.exe"
+      VALUE "LegalCopyright", "DualScreenAlerts contributors | GPL-3.0-only"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
